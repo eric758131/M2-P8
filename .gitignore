@@ -1,0 +1,44 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+*.sqlite3
+db.sqlite3
+
+# Django static files
+static/
+media/
+*.log
+
+# Node / Angular
+node_modules/
+npm-debug.log
+yarn-error.log
+.angular/
+dist/
+tmp/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.production
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

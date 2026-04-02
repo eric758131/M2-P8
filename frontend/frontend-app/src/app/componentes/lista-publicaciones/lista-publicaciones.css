@@ -1,0 +1,12 @@
+.container {
+  padding: 20px;
+}
+
+.list-group-item {
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+.list-group-item:hover {
+  background-color: #f8f9fa;
+}

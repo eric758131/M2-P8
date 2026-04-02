@@ -1,0 +1,21 @@
+<div style="background: white; padding: 20px; border-radius: 10px; margin: 20px;">
+  <h2 style="color: #333;">📝 Lista de Publicaciones</h2>
+  
+  <div *ngIf="cargando" style="color: blue; padding: 20px; text-align: center;">
+    ⏳ Cargando publicaciones...
+  </div>
+  
+  <div *ngIf="error" style="color: red; padding: 20px; background: #ffeeee; border-radius: 5px;">
+    ❌ {{ error }}
+  </div>
+  
+  <div *ngIf="!cargando && publicaciones.length === 0" style="color: orange; padding: 20px;">
+    ⚠️ No hay publicaciones para mostrar
+  </div>
+  
+  <div *ngFor="let pub of publicaciones" style="border: 1px solid #ddd; margin: 10px 0; padding: 15px; border-radius: 8px; background: #f9f9f9;">
+    <h3 style="color: #f5576c;">📌 {{ pub.title | titlecase }}</h3>
+    <p>{{ pub.body }}</p>
+    <small style="color: #666;">👤 Usuario ID: {{ pub.userId }}</small>
+  </div>
+</div>

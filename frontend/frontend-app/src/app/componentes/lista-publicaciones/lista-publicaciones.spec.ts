@@ -1,0 +1,23 @@
+import { ComponentFixture, TestBed } from '@angular/core/testing';
+
+import { ListaPublicaciones } from './lista-publicaciones';
+
+describe('ListaPublicaciones', () => {
+  let component: ListaPublicaciones;
+  let fixture: ComponentFixture<ListaPublicaciones>;
+
+  beforeEach(async () => {
+    await TestBed.configureTestingModule({
+      declarations: [ListaPublicaciones]
+    })
+    .compileComponents();
+
+    fixture = TestBed.createComponent(ListaPublicaciones);
+    component = fixture.componentInstance;
+    await fixture.whenStable();
+  });
+
+  it('should create', () => {
+    expect(component).toBeTruthy();
+  });
+});
